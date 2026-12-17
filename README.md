@@ -1,6 +1,6 @@
 # DS Consulting 사이트
 
-https://potatolife.potato-lifes.com (GitHub Pages)
+https://potatolife2609.potato-lifes.com (GitHub Pages)
 
 - `/` 회사 소개
 - `/evo-squadron/` 진화 비행단 소개·이용약관·개인정보처리방침·환불 정책
