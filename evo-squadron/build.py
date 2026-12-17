@@ -2,7 +2,7 @@
 import json, subprocess, re, pathlib
 C = json.load(open('company.json', encoding='utf-8'))
 CSS = open('style.css', encoding='utf-8').read()
-NAV = '<nav><a href="index.html" class="brand">진화 비행단</a><a href="terms.html">이용약관</a><a href="privacy.html">개인정보처리방침</a><a href="refund.html">환불 정책</a></nav>'
+NAV = '<nav><a href="index.html" class="brand">진화 비행단</a><a href="terms.html">이용약관</a><a href="privacy.html">개인정보처리방침</a><a href="refund.html">환불 정책</a><a href="../">디에스컨설팅</a></nav>'
 def foot():
     return f'<footer><p>{C["company"]} ({C["company_en"]}) · 대표자 {C["ceo"]} · 사업자등록번호 {C["bizno"]} · 통신판매업 {C["ecom"]}<br>주소 {C["address"]} · 문의 <a href="mailto:{C["email"]}">{C["email"]}</a></p><p>© 2026 {C["company_en"]}. All rights reserved.</p></footer>'
 def fill(t):
