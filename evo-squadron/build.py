@@ -5,9 +5,9 @@ C = json.load(open('company.json', encoding='utf-8'))
 CSS = open('style.css', encoding='utf-8').read()
 L = {
   'ko': dict(dir='', lang='ko', brand='진화 비행단', nav=[('terms.html', '이용약관'), ('privacy.html', '개인정보처리방침'), ('refund.html', '환불 정책')], home_link=('../', '디에스컨설팅'), switch=('en/', 'English'),
-             desc=f'진화 비행단 - {C["company"]}가 만든 성장형 비행 슈팅 게임', pages=[('terms', '이용약관'), ('privacy', '개인정보처리방침'), ('refund', '유료 상품·환불 정책')]),
+             desc=f'진화 비행단 - {C["company"]}가 만든 성장형 비행 슈팅 게임', pages=[('terms', '이용약관'), ('privacy', '개인정보처리방침'), ('refund', '유료 상품·환불 정책'), ('delete-account', '계정·데이터 삭제')]),
   'en': dict(dir='en/', lang='en', brand='Evo Squadron', nav=[('terms.html', 'Terms'), ('privacy.html', 'Privacy'), ('refund.html', 'Refunds')], home_link=('../../', 'DS Consulting'), switch=('../', '한국어'),
-             desc=f'Evo Squadron - a growth flight shooter by {C["company_en"]}', pages=[('terms', 'Terms of Service'), ('privacy', 'Privacy Policy'), ('refund', 'Paid Items and Refund Policy')]),
+             desc=f'Evo Squadron - a growth flight shooter by {C["company_en"]}', pages=[('terms', 'Terms of Service'), ('privacy', 'Privacy Policy'), ('refund', 'Paid Items and Refund Policy'), ('delete-account', 'Account and Data Deletion')]),
 }
 def nav(x):
     links = ''.join(f'<a href="{h}">{t}</a>' for h, t in x['nav'])
