@@ -1,0 +1,141 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Account and Data Deletion · Evo Squadron</title><meta name="description" content="Evo Squadron - a growth flight shooter by DS Consulting"><style>@import url("https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700;900&display=swap");
+:root{--paper:#f3efe6;--paper2:#ebe5d8;--ink:#1d1b17;--sub:#5f5a50;--rule:#cfc7b6;--red:#a8321c}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:-apple-system,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;font-size:16px;line-height:1.75;word-break:keep-all}
+a{color:inherit;text-decoration:underline;text-decoration-color:var(--red);text-underline-offset:3px;text-decoration-thickness:1px}
+a:hover{color:var(--red)}
+.serif,h1,h2{font-family:"Noto Serif KR","AppleMyungjo","Batang",serif}
+nav{max-width:1040px;margin:0 auto;padding:22px 24px 16px;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 22px;border-bottom:2px solid var(--ink)}
+nav a{text-decoration:none;font-size:14px;color:var(--sub)}
+nav a:hover{color:var(--ink)}
+nav a.brand{font-family:"Noto Serif KR",serif;font-weight:900;font-size:21px;color:var(--ink);margin-right:auto;letter-spacing:-.5px}
+main{max-width:1040px;margin:0 auto;padding:0 24px 56px}
+/* 머리말 */
+.lead{display:grid;grid-template-columns:1.35fr 1fr;gap:40px;padding:56px 0 44px;border-bottom:1px solid var(--rule)}
+.lead h1{font-size:46px;line-height:1.28;margin:0 0 22px;letter-spacing:-1.5px;font-weight:900}
+.lead h1 em{font-style:normal;color:var(--red)}
+.lead p{margin:0 0 10px;color:var(--sub);max-width:34em}
+.lead .meta{align-self:end;font-size:14px;color:var(--sub);border-left:1px solid var(--rule);padding-left:22px}
+.lead .meta b{display:block;color:var(--ink);font-weight:600}
+.lead .meta div{margin-bottom:14px}
+/* 섹션 */
+.sec{display:grid;grid-template-columns:180px 1fr;gap:28px;padding:38px 0;border-bottom:1px solid var(--rule)}
+.sec>h2{font-size:15px;margin:4px 0 0;font-weight:700;letter-spacing:0}
+.sec>h2 small{display:block;font-family:-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;font-weight:400;color:var(--sub);font-size:13px}
+/* 작업물 */
+.work{display:grid;grid-template-columns:1fr 210px;gap:28px;align-items:start;text-decoration:none}
+.work h3{font-family:"Noto Serif KR",serif;font-size:28px;margin:0 0 4px;letter-spacing:-.8px}
+.work .tag{display:inline-block;font-size:12.5px;border:1px solid var(--ink);padding:0 8px;margin-bottom:14px}
+.work p{margin:0 0 12px}
+.work img{width:100%;display:block;border:1px solid var(--ink);box-shadow:6px 6px 0 var(--paper2)}
+.more{font-size:15px}
+/* 표 */
+dl.info{display:grid;grid-template-columns:150px 1fr;margin:0;font-size:15px}
+dl.info dt,dl.info dd{margin:0;padding:9px 0;border-top:1px solid var(--rule)}
+dl.info dt{color:var(--sub)}
+dl.info dt:first-of-type,dl.info dd:first-of-type{border-top:0;padding-top:0}
+/* 게임 소개 */
+.shots{display:flex;gap:14px;align-items:flex-start}
+.shots figure{margin:0;flex:1}
+.shots img{width:100%;display:block;border:1px solid var(--ink)}
+figcaption{font-size:12.5px;color:var(--sub);margin-top:6px}
+.facts{list-style:none;padding:0;margin:20px 0 0;display:flex;flex-wrap:wrap;gap:0;font-size:14px;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink)}
+.facts li{padding:8px 16px 8px 0;margin-right:16px;border-right:1px solid var(--rule)}
+.facts li:last-child{border-right:0}
+ol.feat{list-style:none;padding:0;margin:0;counter-reset:f;columns:2;column-gap:36px}
+ol.feat li{counter-increment:f;break-inside:avoid;padding:0 0 22px}
+ol.feat li::before{content:counter(f,decimal-leading-zero);font-family:"Noto Serif KR",serif;color:var(--red);font-weight:700;display:block;font-size:14px}
+ol.feat b{display:block;font-size:17px;margin-bottom:2px}
+ol.feat span{color:var(--sub);font-size:15px}
+ul.links{list-style:none;padding:0;margin:0}
+ul.links li{padding:10px 0;border-top:1px solid var(--rule);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+ul.links li:first-child{border-top:0;padding-top:0}
+ul.links span{color:var(--sub);font-size:14px}
+/* 약관 문서 */
+.doc{max-width:720px;padding:40px 0 0}
+.doc h1{font-size:32px;letter-spacing:-1px;margin:0 0 24px;padding-bottom:16px;border-bottom:1px solid var(--rule)}
+.doc h2,.doc h3{font-family:"Noto Serif KR",serif;font-size:19px;margin-top:34px}
+table{border-collapse:collapse;width:100%;font-size:14px;margin:14px 0}
+th,td{border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:8px 10px 8px 0;text-align:left;vertical-align:top}
+th{border-top:2px solid var(--ink);font-weight:600}
+footer{max-width:1040px;margin:0 auto;padding:22px 24px 40px;border-top:2px solid var(--ink);color:var(--sub);font-size:13px;line-height:1.8}
+footer p{margin:0 0 6px}
+@media (max-width:760px){
+  nav{padding:16px 18px 12px}
+  main{padding:0 18px 44px}
+  .lead{grid-template-columns:1fr;gap:22px;padding:36px 0 30px}
+  .lead h1{font-size:32px}
+  .lead .meta{border-left:0;padding-left:0;border-top:1px solid var(--rule);padding-top:16px;display:grid;grid-template-columns:1fr 1fr;gap:0 14px}
+  .sec{grid-template-columns:1fr;gap:14px;padding:30px 0}
+  .work{grid-template-columns:1fr 120px;gap:16px}
+  .work h3{font-size:23px}
+  ol.feat{columns:1}
+  dl.info{grid-template-columns:112px 1fr;font-size:14px}
+  footer{padding:20px 18px 34px}
+}
+.shots{max-width:560px}
+.doc table{display:block;overflow-x:auto}
+.doc{overflow-wrap:anywhere}
+</style></head><body><nav><a href="index.html" class="brand">Evo Squadron</a><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a><a href="refund.html">Refunds</a><a href="../../">DS Consulting</a><a href="../" hreflang="ko">한국어</a></nav><main><article class="doc"><h1 id="evo-squadron-account-and-data-deletion">Evo Squadron account and
+data deletion</h1>
+<p>How to delete your Evo Squadron account and the data stored on our
+servers (developer: DS Consulting).</p>
+<h2 id="option-1.-delete-in-the-game">Option 1. Delete in the game</h2>
+<ol type="1">
+<li>Open the game and tap <strong>Account · Continue on another
+device</strong> at the bottom of the lobby.</li>
+<li>Tap <strong>Delete account</strong>, read the notice, then tap
+<strong>Delete</strong>.</li>
+<li>Your progress, ranking, nickname and sign-in account are deleted
+from the server immediately.</li>
+</ol>
+<h2 id="option-2.-request-by-email">Option 2. Request by email</h2>
+<p>If you removed the game or can’t open it, email <a
+href="mailto:potatolife2609@gmail.com">potatolife2609@gmail.com</a> with
+the details below. We delete the data within 10 days and reply.</p>
+<ul>
+<li>Subject: Evo Squadron account deletion request</li>
+<li>Your in-game nickname (if any) and the linked Google or Apple
+account email (if any)</li>
+</ul>
+<h2 id="data-that-is-deleted">Data that is deleted</h2>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Data</th>
+<th>Handling</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Sign-in account (account ID, linked Google/Apple email)</td>
+<td>Deleted immediately</td>
+</tr>
+<tr class="even">
+<td>Game progress (aircraft, gear, coins, parts, stage records)</td>
+<td>Deleted immediately</td>
+</tr>
+<tr class="odd">
+<td>Ranking records and nickname</td>
+<td>Deleted immediately (public ranking updates within 30 minutes)</td>
+</tr>
+<tr class="even">
+<td>Backups at our service provider (Google Firebase)</td>
+<td>Deleted within 180 days</td>
+</tr>
+</tbody>
+</table>
+<p>Payment records are kept by Google Play or the App Store. Transaction
+records we are required to keep under Korean e-commerce law are kept
+only for that period (5 years). Deleted progress and purchased items
+can’t be restored.</p>
+<h2 id="deleting-only-some-data">Deleting only some data</h2>
+<p>To delete only your ranking nickname or ranking records while keeping
+your account, email us at the address above. We handle it within 10
+days.</p>
+</article></main><footer><p>DS Consulting (디에스컨설팅) · Representative Dongseok Seo · Business registration no. 877-29-01749 · Mail-order business report Filing in progress<br>Address Unit 205, Bldg A, 17 Yangcheon-ro 47na-gil, Gangseo-gu, Seoul, Republic of Korea · Contact <a href="mailto:potatolife2609@gmail.com">potatolife2609@gmail.com</a></p><p>© 2026 DS Consulting. All rights reserved.</p></footer></body></html>

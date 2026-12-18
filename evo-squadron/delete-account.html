@@ -1,0 +1,139 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>계정·데이터 삭제 · 진화 비행단</title><meta name="description" content="진화 비행단 - 디에스컨설팅가 만든 성장형 비행 슈팅 게임"><style>@import url("https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700;900&display=swap");
+:root{--paper:#f3efe6;--paper2:#ebe5d8;--ink:#1d1b17;--sub:#5f5a50;--rule:#cfc7b6;--red:#a8321c}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:-apple-system,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;font-size:16px;line-height:1.75;word-break:keep-all}
+a{color:inherit;text-decoration:underline;text-decoration-color:var(--red);text-underline-offset:3px;text-decoration-thickness:1px}
+a:hover{color:var(--red)}
+.serif,h1,h2{font-family:"Noto Serif KR","AppleMyungjo","Batang",serif}
+nav{max-width:1040px;margin:0 auto;padding:22px 24px 16px;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 22px;border-bottom:2px solid var(--ink)}
+nav a{text-decoration:none;font-size:14px;color:var(--sub)}
+nav a:hover{color:var(--ink)}
+nav a.brand{font-family:"Noto Serif KR",serif;font-weight:900;font-size:21px;color:var(--ink);margin-right:auto;letter-spacing:-.5px}
+main{max-width:1040px;margin:0 auto;padding:0 24px 56px}
+/* 머리말 */
+.lead{display:grid;grid-template-columns:1.35fr 1fr;gap:40px;padding:56px 0 44px;border-bottom:1px solid var(--rule)}
+.lead h1{font-size:46px;line-height:1.28;margin:0 0 22px;letter-spacing:-1.5px;font-weight:900}
+.lead h1 em{font-style:normal;color:var(--red)}
+.lead p{margin:0 0 10px;color:var(--sub);max-width:34em}
+.lead .meta{align-self:end;font-size:14px;color:var(--sub);border-left:1px solid var(--rule);padding-left:22px}
+.lead .meta b{display:block;color:var(--ink);font-weight:600}
+.lead .meta div{margin-bottom:14px}
+/* 섹션 */
+.sec{display:grid;grid-template-columns:180px 1fr;gap:28px;padding:38px 0;border-bottom:1px solid var(--rule)}
+.sec>h2{font-size:15px;margin:4px 0 0;font-weight:700;letter-spacing:0}
+.sec>h2 small{display:block;font-family:-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;font-weight:400;color:var(--sub);font-size:13px}
+/* 작업물 */
+.work{display:grid;grid-template-columns:1fr 210px;gap:28px;align-items:start;text-decoration:none}
+.work h3{font-family:"Noto Serif KR",serif;font-size:28px;margin:0 0 4px;letter-spacing:-.8px}
+.work .tag{display:inline-block;font-size:12.5px;border:1px solid var(--ink);padding:0 8px;margin-bottom:14px}
+.work p{margin:0 0 12px}
+.work img{width:100%;display:block;border:1px solid var(--ink);box-shadow:6px 6px 0 var(--paper2)}
+.more{font-size:15px}
+/* 표 */
+dl.info{display:grid;grid-template-columns:150px 1fr;margin:0;font-size:15px}
+dl.info dt,dl.info dd{margin:0;padding:9px 0;border-top:1px solid var(--rule)}
+dl.info dt{color:var(--sub)}
+dl.info dt:first-of-type,dl.info dd:first-of-type{border-top:0;padding-top:0}
+/* 게임 소개 */
+.shots{display:flex;gap:14px;align-items:flex-start}
+.shots figure{margin:0;flex:1}
+.shots img{width:100%;display:block;border:1px solid var(--ink)}
+figcaption{font-size:12.5px;color:var(--sub);margin-top:6px}
+.facts{list-style:none;padding:0;margin:20px 0 0;display:flex;flex-wrap:wrap;gap:0;font-size:14px;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink)}
+.facts li{padding:8px 16px 8px 0;margin-right:16px;border-right:1px solid var(--rule)}
+.facts li:last-child{border-right:0}
+ol.feat{list-style:none;padding:0;margin:0;counter-reset:f;columns:2;column-gap:36px}
+ol.feat li{counter-increment:f;break-inside:avoid;padding:0 0 22px}
+ol.feat li::before{content:counter(f,decimal-leading-zero);font-family:"Noto Serif KR",serif;color:var(--red);font-weight:700;display:block;font-size:14px}
+ol.feat b{display:block;font-size:17px;margin-bottom:2px}
+ol.feat span{color:var(--sub);font-size:15px}
+ul.links{list-style:none;padding:0;margin:0}
+ul.links li{padding:10px 0;border-top:1px solid var(--rule);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+ul.links li:first-child{border-top:0;padding-top:0}
+ul.links span{color:var(--sub);font-size:14px}
+/* 약관 문서 */
+.doc{max-width:720px;padding:40px 0 0}
+.doc h1{font-size:32px;letter-spacing:-1px;margin:0 0 24px;padding-bottom:16px;border-bottom:1px solid var(--rule)}
+.doc h2,.doc h3{font-family:"Noto Serif KR",serif;font-size:19px;margin-top:34px}
+table{border-collapse:collapse;width:100%;font-size:14px;margin:14px 0}
+th,td{border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:8px 10px 8px 0;text-align:left;vertical-align:top}
+th{border-top:2px solid var(--ink);font-weight:600}
+footer{max-width:1040px;margin:0 auto;padding:22px 24px 40px;border-top:2px solid var(--ink);color:var(--sub);font-size:13px;line-height:1.8}
+footer p{margin:0 0 6px}
+@media (max-width:760px){
+  nav{padding:16px 18px 12px}
+  main{padding:0 18px 44px}
+  .lead{grid-template-columns:1fr;gap:22px;padding:36px 0 30px}
+  .lead h1{font-size:32px}
+  .lead .meta{border-left:0;padding-left:0;border-top:1px solid var(--rule);padding-top:16px;display:grid;grid-template-columns:1fr 1fr;gap:0 14px}
+  .sec{grid-template-columns:1fr;gap:14px;padding:30px 0}
+  .work{grid-template-columns:1fr 120px;gap:16px}
+  .work h3{font-size:23px}
+  ol.feat{columns:1}
+  dl.info{grid-template-columns:112px 1fr;font-size:14px}
+  footer{padding:20px 18px 34px}
+}
+.shots{max-width:560px}
+.doc table{display:block;overflow-x:auto}
+.doc{overflow-wrap:anywhere}
+</style></head><body><nav><a href="index.html" class="brand">진화 비행단</a><a href="terms.html">이용약관</a><a href="privacy.html">개인정보처리방침</a><a href="refund.html">환불 정책</a><a href="../">디에스컨설팅</a><a href="en/" hreflang="en">English</a></nav><main><article class="doc"><h1 id="진화-비행단-계정데이터-삭제-안내">진화 비행단 계정·데이터 삭제
+안내</h1>
+<p>진화 비행단(개발사 디에스컨설팅)의 계정과 서버에 저장된 데이터를
+지우는 방법입니다.</p>
+<h2 id="방법-1.-게임-안에서-바로-삭제">방법 1. 게임 안에서 바로
+삭제</h2>
+<ol type="1">
+<li>게임을 열고 로비 아래쪽 <strong>계정 · 다른 기기에서
+이어하기</strong> 버튼을 누릅니다.</li>
+<li><strong>계정 삭제</strong>를 누르고, 안내 문구를 확인한 뒤
+<strong>삭제</strong>를 누릅니다.</li>
+<li>서버의 진행·랭킹·닉네임과 로그인 계정이 바로 지워집니다.</li>
+</ol>
+<h2 id="방법-2.-이메일로-요청">방법 2. 이메일로 요청</h2>
+<p>게임을 지웠거나 실행할 수 없으면 <a
+href="mailto:potatolife2609@gmail.com">potatolife2609@gmail.com</a>로
+아래 내용을 보내 주세요. 받은 날부터 10일 안에 지우고 답장드립니다.</p>
+<ul>
+<li>제목: 진화 비행단 계정 삭제 요청</li>
+<li>게임 닉네임(있다면)과 연결한 구글·애플 계정 이메일(있다면)</li>
+</ul>
+<h2 id="지워지는-데이터">지워지는 데이터</h2>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>데이터</th>
+<th>처리</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>로그인 계정(계정 ID, 연결한 구글·애플 계정 이메일)</td>
+<td>즉시 삭제</td>
+</tr>
+<tr class="even">
+<td>게임 진행(기체·장비·코인·부품·스테이지 기록)</td>
+<td>즉시 삭제</td>
+</tr>
+<tr class="odd">
+<td>랭킹 기록과 닉네임</td>
+<td>즉시 삭제(공개 랭킹은 다음 집계 때 사라짐, 최대 30분)</td>
+</tr>
+<tr class="even">
+<td>서비스 제공업체(Google Firebase)의 백업</td>
+<td>최대 180일 안에 삭제</td>
+</tr>
+</tbody>
+</table>
+<p>결제 기록은 구글 플레이·앱스토어가 보관하며, 전자상거래법에 따라
+회사가 따로 보관해야 하는 거래 기록이 있으면 그 기간(5년) 동안만
+보관합니다. 삭제한 진행과 구매한 상품은 되돌릴 수 없습니다.</p>
+<h2 id="계정은-두고-일부-데이터만-지우기">계정은 두고 일부 데이터만
+지우기</h2>
+<p>랭킹 닉네임만 지우거나 랭킹 기록 삭제를 원하면 위 이메일로 요청해
+주세요. 10일 안에 처리합니다.</p>
+</article></main><footer><p>디에스컨설팅 (DS Consulting) · 대표자 서동석 · 사업자등록번호 877-29-01749 · 통신판매업 신고 진행 중<br>주소 서울특별시 강서구 양천로47나길 17, A동 205호(마곡동, 세종보타닉1차) · 문의 <a href="mailto:potatolife2609@gmail.com">potatolife2609@gmail.com</a></p><p>© 2026 DS Consulting. All rights reserved.</p></footer></body></html>
