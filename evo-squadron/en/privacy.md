@@ -2,11 +2,11 @@
 
 **Evo Squadron Privacy Policy**
 
-Effective date: {effective_en}
+Effective date: January 6, 2027 ([previous version](privacy-20261221.html), effective December 21, 2026)
 
 This is an English translation provided for convenience. If it differs from the Korean version, the [Korean version](../privacy.html) prevails.
 
-DS Consulting (the "Company") processes the personal information of users of "Evo Squadron" (the "Game") in accordance with the Personal Information Protection Act of the Republic of Korea. The Game has no separate sign-up, no ads and no analytics tools.
+DS Consulting (the "Company") processes the personal information of users of "Evo Squadron" (the "Game") in accordance with the Personal Information Protection Act of the Republic of Korea. The Game has no separate sign-up and no ads. To fix and improve the Game, we collect usage statistics with Google Analytics (Firebase).
 
 **Article 1 (Information We Process and Why)**
 
@@ -17,19 +17,21 @@ DS Consulting (the "Company") processes the personal information of users of "Ev
 | Game progress | Aircraft, gear, levels, currency, use of purchase limits and other progress records; save time | Cloud save, cross-device continuation | Performance of contract |
 | Rankings | Nickname, best stage, Endless Mode record and when it was reached, aircraft level, main aircraft, this week's and last week's records | Showing rankings, giving weekly rewards | Performance of contract |
 | Automatically generated | IP address, device and browser information (User Agent) | Sign-in security, preventing abuse | Legitimate interest (Art. 15(1)6) |
+| Usage statistics | App instance ID (a random value created for each installation), device model, OS version and language, country/region estimated from the IP address (the IP address itself is not stored), first launch, sessions and time spent, screens visited, stage starts and results (clear, shot down, quit, progress), progress band (in steps of 10 stages), shop item views, purchase attempts and results (item type), in-app purchase information (item, price) | Understanding usage, improving difficulty and screens, finding errors | Legitimate interest (Art. 15(1)6) |
 | Payments | Order number, item, purchase time (we do not receive card or other payment method details) | Delivering items, restoring purchases, handling refunds | Performance of contract, legal obligation |
 | Customer inquiries | Email address, inquiry content | Answering inquiries, handling disputes | Consent (when you contact us) |
 
-The Company does not collect names, phone numbers, location, contacts, photos or advertising identifiers. Nicknames and ranking records are visible to other users.
+The Company does not collect names, phone numbers, precise location, contacts, photos or advertising identifiers. Usage statistics never include your nickname, email or game account identifier (UID). Nicknames and ranking records are visible to other users.
 
 **Article 2 (Retention and Deletion)**
 
 1. Account, progress, ranking and nickname information is kept until the user deletes their account or the service ends.
 2. When a user deletes their account in the Game, progress, rankings, nickname and sign-in account are deleted immediately. They are removed from Google's backup systems within 180 days.
 3. IP addresses recorded for sign-in security are kept for a few weeks and then deleted.
-4. Payment records are kept as required by the Act on Consumer Protection in Electronic Commerce: records of contracts, payments and supply for 5 years, and records of consumer complaints and disputes for 3 years.
-5. Customer inquiry emails are kept for 3 years after the inquiry is resolved and then deleted.
-6. Information whose retention period has ended is deleted in a way that cannot be recovered.
+4. Individual usage statistics records are automatically deleted from Google Analytics 2 months after collection; only aggregate statistics that cannot identify anyone remain.
+5. Payment records are kept as required by the Act on Consumer Protection in Electronic Commerce: records of contracts, payments and supply for 5 years, and records of consumer complaints and disputes for 3 years.
+6. Customer inquiry emails are kept for 3 years after the inquiry is resolved and then deleted.
+7. Information whose retention period has ended is deleted in a way that cannot be recovered.
 
 **Article 3 (Sharing with Third Parties)** The Company does not sell or provide users' personal information to third parties, except where required by law, such as a request from investigative authorities.
 
@@ -37,7 +39,7 @@ The Company does not collect names, phone numbers, location, contacts, photos or
 
 | Processor | Work entrusted |
 | --- | --- |
-| Google LLC (Firebase) | Sign-in, storing progress and ranking data, server operation |
+| Google LLC (Firebase) | Sign-in, storing progress and ranking data, server operation, usage statistics analysis (Google Analytics) |
 | Google LLC (Google Play), Apple Inc. (App Store) | Payments and refunds |
 
 **Article 5 (Transfer Outside Korea)** To perform the service contract, the Company processes and stores personal information outside Korea as follows (Personal Information Protection Act, Art. 28-8(1)3).
@@ -46,10 +48,16 @@ The Company does not collect names, phone numbers, location, contacts, photos or
 | --- | --- |
 | Recipient | Google LLC (contact: https://support.google.com/policies/contact/general\_privacy\_form) |
 | Countries | United States (sign-in information) and other countries where Google data centers are located |
-| Items | Automatic sign-in, account linking and automatically generated information from Article 1. Progress and ranking data are stored in the Seoul region |
+| Items | Automatic sign-in, account linking, automatically generated information and usage statistics from Article 1. Progress and ranking data are stored in the Seoul region |
 | When and how | Sent encrypted over the network while you use the Game |
 | Retention | Same as Article 2 |
 | How to refuse | If you do not want the transfer, you can stop using the Game or delete your account. In that case you cannot use the Game. |
+
+**Article 5-2 (Automatic Collection Tools and How to Refuse)**
+
+1. The Game uses Google Analytics (Firebase) for usage statistics. This tool creates an app instance ID on the device and collects the usage statistics items in Article 1. Advertising identifier collection and ad personalization are turned off.
+2. If you do not want usage statistics, tap "Turn off usage statistics" at the bottom of the Game's first screen. Collection stops from then on and the device's app instance ID is reset. Records already sent are deleted automatically after 2 months under Article 2. Uninstalling the Game also deletes the app instance ID.
+3. Refusing usage statistics does not limit your use of the Game.
 
 **Article 6 (Children Under 14)** The Company processes only the information strictly needed to provide the Game and does not separately collect information about children under 14. If the Company learns that a user is under 14 in processing that requires consent, such as a customer inquiry, it will obtain a legal guardian's consent or delete that information.
 
